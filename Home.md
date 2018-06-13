@@ -65,3 +65,5 @@ To check if the libhsl.so location is added to the LIBRARY_PATH, use:
 
       echo $LD_LIBRARY_PATH
 
+Check this link for more infos: 
+[https://github.com/casadi/casadi/wiki/Obtaining-HSL](https://github.com/casadi/casadi/wiki/Obtaining-HSL)
